@@ -1,0 +1,41 @@
+{
+  "name": "xrpl-connect",
+  "version": "0.5.0",
+  "description": "The easiest way to connect XRPL wallets to your app - Framework-agnostic toolkit with plug-and-play UI",
+  "author": "XRPL Connect Contributors",
+  "license": "MIT",
+  "type": "module",
+  "main": "./xrpl-connect.umd.js",
+  "module": "./xrpl-connect.mjs",
+  "exports": {
+    ".": {
+      "import": "./xrpl-connect.mjs",
+      "require": "./xrpl-connect.umd.js"
+    }
+  },
+  "keywords": [
+    "xrpl",
+    "wallet",
+    "web3",
+    "xaman",
+    "crossmark",
+    "gemwallet",
+    "walletconnect",
+    "ledger",
+    "wallet-adapter",
+    "wallet-connection",
+    "web-component",
+    "ui",
+    "react",
+    "vue",
+    "vanilla-js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XRPL-Commons/xrpl-connect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/XRPL-Commons/xrpl-connect/issues"
+  },
+  "homepage": "https://github.com/XRPL-Commons/xrpl-connect#readme"
+}
